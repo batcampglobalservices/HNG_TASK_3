@@ -1,0 +1,24 @@
+{
+  "name": "telex-mastra-agent",
+  "version": "1.0.0",
+  "description": "Task Reminder AI Agent for Telex.im using Mastra (with fallback)",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": ["telex","mastra","agent","express","tasks"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.4.0",
+    "dotenv": "^16.0.0",
+    "express": "^4.18.2"
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.22"
+  }
+}

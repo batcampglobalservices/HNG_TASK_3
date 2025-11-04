@@ -1,0 +1,23 @@
+{
+  "active": true,
+  "category": "utilities",
+  "description": "A task reminder AI agent",
+  "id": "task_reminder_001",
+  "long_description": "You help users manage reminders and deadlines",
+  "name": "task_reminder_agent",
+  "nodes": [
+    {
+      "id": "task_agent",
+      "name": "task agent",
+      "parameters": {},
+      "position": [800, -100],
+      "type": "a2a/mastra-a2a-node",
+      "typeVersion": 1,
+      "url": "http://localhost:3000/agent"
+    }
+  ],
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "short_description": "An AI agent that manages tasks and reminders."
+}

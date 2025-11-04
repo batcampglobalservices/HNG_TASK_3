@@ -1,0 +1,14 @@
+# Railway Config as Code
+# Docs: https://docs.railway.com/guides/config-as-code
+
+[build]
+# Use Nixpacks (Railway auto-detects Node, but this keeps it explicit)
+builder = "nixpacks"
+
+[deploy]
+# Start command for the service
+startCommand = "npm start"
+# Healthcheck path for readiness
+healthcheckPath = "/"
+# Optional: increase if cold starts take longer
+healthcheckTimeout = 100
